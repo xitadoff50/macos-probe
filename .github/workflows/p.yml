@@ -1,7 +1,7 @@
 name: probe
-on: [push, workflow_dispatch]
+on: [workflow_dispatch]
 jobs:
   m:
-    runs-on: macos-14
+    runs-on: macos-latest
     steps:
-      - run: echo ok && sw_vers
+      - run: echo ok && uname -a
