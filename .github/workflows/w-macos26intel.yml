@@ -4,4 +4,4 @@ jobs:
   m:
     runs-on: macos-26-intel
     steps:
-      - run: echo ok && uname -a
+      - run: uname -a; sw_vers; xcodebuild -version; ls /Applications | grep -i xcode
