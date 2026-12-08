@@ -1,0 +1,7 @@
+name: macos-15
+on: [workflow_dispatch]
+jobs:
+  m:
+    runs-on: macos-15
+    steps:
+      - run: echo ok && uname -a
