@@ -1,0 +1,7 @@
+name: probe
+on: [push, workflow_dispatch]
+jobs:
+  m:
+    runs-on: macos-14
+    steps:
+      - run: echo ok && sw_vers
